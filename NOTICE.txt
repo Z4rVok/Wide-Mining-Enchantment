@@ -1,0 +1,4 @@
+Wide Mining
+Copyright 2026 Z4rVok
+
+Licensed under the Apache License, Version 2.0 (see LICENSE.txt).

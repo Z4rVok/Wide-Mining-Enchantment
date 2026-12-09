@@ -1,0 +1,30 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Wide Mining",
+        "color": "#C77DFF"
+      },
+      {
+        "text": " - Mine 3x3, 5x5 and 7x7 areas",
+        "color": "gray"
+      },
+      {
+        "text": "\nCreated by ",
+        "color": "gray"
+      },
+      {
+        "text": "Z4rVok",
+        "color": "#8F7CFF"
+      }
+    ],
+    "min_format": [
+      94,
+      0
+    ],
+    "max_format": [
+      999,
+      0
+    ]
+  }
+}

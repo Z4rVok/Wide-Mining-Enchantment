@@ -82,4 +82,5 @@ scoreboard objectives add .wm.hit dummy
 scoreboard objectives add .wm.silk dummy
 scoreboard objectives add .wm.tmp dummy
 scoreboard objectives add .wm.sneak minecraft.custom:minecraft.sneak_time
+schedule function wide_mining:tick 1t replace
 tellraw @a [{"text":"[Wide Mining] ","color":"light_purple","bold":true},{"text":"Loaded. Enchant a pickaxe or shovel with Wide Mining (I=3x3, II=5x5, III=7x7). Sneak to mine one block.","color":"gray","bold":false},{"text":" Created by ","color":"dark_gray","bold":false},{"text":"Z4rVok","color":"light_purple","bold":false}]

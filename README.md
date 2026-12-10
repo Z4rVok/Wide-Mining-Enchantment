@@ -1,4 +1,4 @@
-# ⛏️ Wide Mining
+# ⛏️ Wide Mining Enchantment
 
 *by **Z4rVok***
 

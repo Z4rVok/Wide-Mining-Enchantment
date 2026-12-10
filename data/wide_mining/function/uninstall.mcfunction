@@ -82,5 +82,8 @@ scoreboard objectives remove .wm.hit
 scoreboard objectives remove .wm.silk
 scoreboard objectives remove .wm.tmp
 scoreboard objectives remove .wm.sneak
-data remove storage wide_mining:tmp
+schedule clear wide_mining:tick
+data remove storage wide_mining:tmp try
+data remove storage wide_mining:tmp dmg
+data remove storage wide_mining:tmp xp
 tellraw @a {"text":"[Wide Mining] Uninstalled. Now remove the pack from the datapacks folder.","color":"red"}

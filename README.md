@@ -50,7 +50,7 @@ To remove the pack cleanly, run `/function wide_mining:uninstall`, then delete i
 
 ## 📦 Installation
 
-1. **Download** the `.zip` from [Modrinth](https://modrinth.com/) or the [Releases](../../releases) page
+1. **Download** the `.zip` from [Modrinth]([https://modrinth.com/](https://modrinth.com/datapack/wide-mining-enchantment)) or the [Releases](../../releases) page
 2. **Put it** in `.minecraft/saves/<your world>/datapacks/`
 3. Type **`/reload`** in game (or reopen the world)
 
